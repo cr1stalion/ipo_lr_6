@@ -1,8 +1,18 @@
-list = ("aaaa","bbabab","cdbdb","dabbdb","ebdbdb","fbdbdb")
-count = 0
-for i in range (len(list)):
-    el = list[i]
-    if "a" in el:
-        count+=1
+# Мозалевский Глеб Вариант 1
+# Создаю список из 6 строк, строки выбрал произвольно
+list_strings = ["aaaa", "bbabab", "cdbdb", "dabbdb", "ebdbdb", "fbdbdb"]
 
-print(f" Количество строк с символом а: {count}")
+# Ввожу счётчик для строк, содержащих букву 'a'
+count = 0
+
+# Прохожу по всем элементам списка с помощью цикла
+for i in range(len(list_strings)):
+    # Беру текущий элемент списка
+    el = list_strings[i]
+    # Проверяю, есть ли в строке буква 'a'
+    if "a" in el:
+        # Если есть, увеличиваю счётчик
+        count += 1
+
+# Вывожу итоговое количество строк, содержащих букву 'a'
+print(f"Количество строк с символом 'a': {count}")
